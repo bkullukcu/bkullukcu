@@ -1,28 +1,17 @@
-<p align="center">
-  <img src = "https://github.com/bkullukcu/bkullukcu/blob/master/namegif.gif" width = "600" height = "300" align = "center">
-</p>
+# Berkay Kullukcu
 
-<p align="center">
- <a href="mailto:bkullukcu@gmail.com"><img src = "https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white"></a>   
- <a href="https://www.linkedin.com/in/bkullukcu"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-</p>
+Researcher at TH Wildau · Doctoral researcher at TU Dresden
 
-<!--
-<p align ="center">
-<a href="https://github.com/bkullukcu/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=bkullukcu&count_private=true&show_icons=true&theme=shades-of-purple" />
-</a>
-  </p>
-</a>
--->
-<p align="center">
-I'm an Acoustics Engineer. I do Python programming. Feel free to contact me.
-</p>
-<p align="center">
-📫 [@Berkay Kullukçu](https://www.linkedin.com/in/bkullukcu)
-</p>
-<h1 align="center"></h1>
+My research focuses on experimental vibroacoustics, structural condition monitoring and vehicle psychoacoustics. I work with vibration and acoustic measurements, signal processing, and reproducible scientific software.
 
-<p align ="center">
-| <img src="https://github.com/bkullukcu/bkullukcu/blob/master/git.svg" width=60> | <img src="https://github.com/bkullukcu/bkullukcu/blob/master/github.svg" width=60> | <img src="https://github.com/bkullukcu/bkullukcu/blob/master/mysql.svg" width=60> | <img src="https://github.com/bkullukcu/bkullukcu/blob/master/python.svg" width=60> | <img src="https://github.com/bkullukcu/bkullukcu/blob/master/visualstudiocode.svg" width=60> |
-</p>
+## Research
+- Experimental structural dynamics and bolted-joint diagnostics
+- Human perception of vehicle warning sounds (AVAS)
+- Reproducible measurement and computational methods
+
+## Selected public outputs
+- [Data in Brief: full-field LDV FRF dataset article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13695102/)
+- [LDV dataset on Zenodo](https://zenodo.org/records/20038951) — see version history
+- [FRF/FRAC screening preprint](https://arxiv.org/abs/2609.05218)
+
+[Academic website](https://bkullukcu.github.io/) · [ORCID](https://orcid.org/0000-0002-0784-1537) · [LinkedIn](https://www.linkedin.com/in/bkullukcu/)
