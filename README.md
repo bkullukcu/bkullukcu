@@ -17,11 +17,13 @@ Doctoral Researcher at TU Dresden, Germany
 
 ## Research Software
 
-| Software | Research Focus |
-|---|---|
-| [SparseLDV-QA](https://github.com/bkullukcu/SparseLDV-QA) | Sparse LDV measurements and reconstruction quality assessment |
-| [ModalBridge](https://github.com/bkullukcu/ModalBridge) | Experimental and computational modal analysis |
-| [SemanticAVAS](https://github.com/bkullukcu/SemanticAVAS) | Semantic and psychoacoustic evaluation of vehicle warning sounds |
+| Software | Research Focus | Interactive Demo |
+|---|---|---|
+| [SparseLDV-QA](https://github.com/bkullukcu/SparseLDV-QA) | Sparse LDV measurements and reconstruction quality assessment | [Try the demo](https://huggingface.co/spaces/bkullukcu/SparseLDV-QA) |
+| [ModalBridge](https://github.com/bkullukcu/ModalBridge) | Experimental and computational modal analysis | [Try the demo](https://huggingface.co/spaces/bkullukcu/ModalBridge) |
+| [SemanticAVAS](https://github.com/bkullukcu/SemanticAVAS) | Semantic and psychoacoustic evaluation of vehicle warning sounds | [Try the demo](https://huggingface.co/spaces/bkullukcu/SemanticAVAS) |
+
+Browser-based demos use synthetic examples and illustrate selected methods, not independent experimental validation.
 
 ## Open Research Data
 
@@ -33,6 +35,7 @@ Doctoral Researcher at TU Dresden, Germany
 - [ORCID](https://orcid.org/0000-0002-0784-1537)
 - [LinkedIn](https://www.linkedin.com/in/bkullukcu/)
 - [ResearchGate](https://www.researchgate.net/profile/Berkay-Kullukcu-2)
+- [Hugging Face](https://huggingface.co/bkullukcu)
 
 ## Research Collaboration
 
